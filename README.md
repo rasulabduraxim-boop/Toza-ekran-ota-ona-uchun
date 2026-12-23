@@ -1,0 +1,1 @@
+# Toza-ekran-ota-ona-uchun
